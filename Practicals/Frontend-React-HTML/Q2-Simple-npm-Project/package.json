@@ -1,0 +1,11 @@
+{
+  "name": "simple-npm-project",
+  "version": "1.0.0",
+  "description": "Simple Node.js npm project for Web Technology Assignment 3",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "M.Sc. (Computer Applications) Student",
+  "license": "ISC"
+}
